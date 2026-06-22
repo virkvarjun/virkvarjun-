@@ -10,4 +10,4 @@ currently, i'm working on biomedical machine learning research in improving a th
 
 i also am working to become a pro at tennis. 
 
-reach out: a23virk@uwaterloo.ca 
+reach out: a23virk [at] uwaterloo dot ca 
